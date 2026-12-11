@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7e9e6">
+<title>Happy Birthday, My Lovely Naura ♡ — 11 December</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fffaf2;
+  --paper2:#fff3e9;
+  --cream:#fdf6ec;
+  --pink:#f2c9cb;
+  --pink2:#e9aeb8;
+  --dusty:#d995a3;
+  --rose:#b85e70;
+  --burgundy:#653b4b;
+  --burgundy-deep:#4f2d3b;
+  --ink:#4f4047;
+  --muted:#7e676f;
+  --sage:#a9b7a0;
+  --rosegold:#c88d74;
+  --gold:#c69a5b;
+  --lilac:#d9cce4;
+  --shadow:0 16px 40px rgba(91,55,65,.12);
+  --shadow-soft:0 10px 26px rgba(91,55,65,.09);
+  --font-serif:'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-script:'Caveat', 'Brush Script MT', 'Segoe Script', cursive;
+  --font-sans:'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+  max-width:100%;
+  overflow-x:hidden;
+}
+body{
+  font-family:var(--font-sans);
+  color:var(--ink);
+  background:var(--paper);
+  max-width:100%;
+  overflow-x:hidden;
+  line-height:1.75;
+}
+@supports (overflow-x:clip){
+  html,body{overflow-x:clip}
+}
+
+button{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+
+section{
+  position:relative;
+  padding:clamp(68px, 9vw, 98px) clamp(18px, 4vw, 28px);
+  scroll-margin-top:12px;
+}
+
+.kicker{
+  font-size:11px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--rose);
+  font-weight:700;
+}
+.script{font-family:var(--font-script)}
+.serif{font-family:var(--font-serif)}
+
+.paper-card{
+  background:var(--paper);
+  border:1px solid rgba(200,141,116,.26);
+  box-shadow:var(--shadow);
+  border-radius:10px;
+}
+
+.tape{
+  position:absolute;
+  width:84px;
+  height:24px;
+  background:linear-gradient(90deg, rgba(242,201,203,.78), rgba(233,174,184,.72));
+  border-left:1px dashed rgba(255,255,255,.65);
+  border-right:1px dashed rgba(255,255,255,.65);
+  top:-12px;
+  left:50%;
+  transform:translateX(-50%) rotate(-3.5deg);
+  box-shadow:0 2px 6px rgba(91,55,65,.08);
+  pointer-events:none;
+}
+
+/* 1. BIRTHDAY OPENING */
+#hero{
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(255,255,255,.9) 0 4%, transparent 5%),
+    radial-gradient(circle at 86% 80%, rgba(242,201,203,.45) 0 7%, transparent 8%),
+    radial-gradient(circle at 82% 20%, rgba(217,204,228,.35) 0 5%, transparent 6%),
+    linear-gradient(140deg, #f9eae4 0%, #f5dce0 52%, #efe4ec 100%);
+  overflow:hidden;
+}
+
+.hero-stack{
+  position:relative;
+  width:min(760px, 92vw);
+  margin:auto;
+}
+
+.hero-backsheet{
+  position:absolute;
+  inset:5px -5px -5px 5px;
+  background:#f7e4df;
+  border:1px solid rgba(200,141,116,.25);
+  border-radius:8px;
+  transform:rotate(1.4deg);
+  box-shadow:var(--shadow-soft);
+  pointer-events:none;
+}
+
+.hero-paper{
+  position:relative;
+  z-index:1;
+  width:100%;
+  padding:clamp(38px, 7vw, 74px) clamp(20px, 5vw, 44px);
+  background:rgba(255,250,242,.96);
+  border:1px solid rgba(200,141,116,.3);
+  border-radius:8px;
+  box-shadow:0 24px 64px rgba(101,59,75,.14);
+  transform:rotate(-0.8deg);
+}
+
+.hero-paper::before,
+.hero-paper::after{
+  content:"✿";
+  position:absolute;
+  color:var(--dusty);
+  font-size:clamp(24px, 4vw, 34px);
+  opacity:.85;
+  pointer-events:none;
+}
+.hero-paper::before{top:16px;left:20px}
+.hero-paper::after{bottom:16px;right:22px}
+
+.hero-date-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 16px;
+  margin-bottom:14px;
+  border-radius:999px;
+  background:#faece8;
+  border:1px dashed var(--rosegold);
+  color:var(--burgundy);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2.4px;
+  text-transform:uppercase;
+}
+
+.hero-eyebrow{
+  letter-spacing:3.5px;
+  font-size:11px;
+  color:var(--rose);
+  text-transform:uppercase;
+  font-weight:700;
+}
+
+.hero-title{
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:clamp(54px, 11.5vw, 108px);
+  line-height:.94;
+  color:var(--rose);
+  margin:14px 0 6px;
+}
+
+.hero-name{
+  font-family:var(--font-serif);
+  font-weight:800;
+  font-size:clamp(26px, 5.6vw, 46px);
+  line-height:1.18;
+  color:var(--burgundy);
+}
+
+.hero-divider{
+  width:110px;
+  height:1px;
+  background:linear-gradient(90deg, transparent, var(--rosegold), transparent);
+  margin:18px auto;
+}
+
+.hero-note{
+  max-width:480px;
+  margin:0 auto;
+  line-height:1.85;
+  font-size:clamp(14.5px, 2.5vw, 16px);
+  color:var(--ink);
+}
+
+.hero-meta-row{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  margin-top:26px;
+  flex-wrap:wrap;
+}
+
+.hero-stamp{
+  display:inline-grid;
+  place-items:center;
+  width:76px;
+  height:76px;
+  border:1.5px dashed var(--rosegold);
+  border-radius:50%;
+  background:#fff6f2;
+  color:var(--rose);
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:25px;
+  line-height:1.05;
+  transform:rotate(8deg);
+  box-shadow:0 4px 12px rgba(184,94,112,.1);
+}
+
+.hero-tag{
+  padding:8px 14px;
+  background:#fff;
+  border:1px solid rgba(184,94,112,.22);
+  border-radius:4px;
+  font-family:var(--font-script);
+  font-size:22px;
+  color:var(--burgundy);
+  transform:rotate(-2deg);
+  box-shadow:0 4px 12px rgba(91,55,65,.06);
+}
+
+.scroll-cue{
+  display:inline-block;
+  margin-top:28px;
+  padding:8px 14px;
+  font-size:11.5px;
+  letter-spacing:2.2px;
+  color:#8f636f;
+  text-decoration:none;
+  touch-action:manipulation;
+  animation:bob 2.2s ease-in-out infinite;
+}
+.scroll-cue:focus-visible{
+  outline:2px solid var(--rose);
+  outline-offset:4px;
+  border-radius:6px;
+}
+@keyframes bob{50%{transform:translateY(6px)}}
+
+.decor{
+  position:absolute;
+  font-size:clamp(22px, 3.8vw, 38px);
+  opacity:.52;
+  pointer-events:none;
+  user-select:none;
+}
+.decor.d1{top:10%;left:7%;transform:rotate(-15deg)}
+.decor.d2{right:8%;top:15%;transform:rotate(12deg)}
+.decor.d3{bottom:9%;left:11%;transform:rotate(9deg)}
+.decor.d4{bottom:11%;right:10%;transform:rotate(-12deg)}
+
+.section-head{
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 42px;
+}
+.section-head h2{
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:clamp(36px, 6.2vw, 56px);
+  line-height:1.06;
+  color:var(--rose);
+  margin:8px 0;
+}
+.section-head p{
+  font-size:clamp(14px, 2.4vw, 15.5px);
+  line-height:1.8;
+  color:var(--muted);
+}
+
+/* 2. BIRTHDAY LETTER */
+#letter-section{
+  background:linear-gradient(180deg, #fff8f1 0%, #fff4eb 100%);
+  text-align:center;
+}
+.letter-intro{
+  margin:0 auto;
+  max-width:520px;
+}
+
+.envelope-wrap{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  margin:6px auto 12px;
+}
+
+.envelope{
+  position:relative;
+  width:min(340px, 84vw);
+  height:216px;
+  margin:0 auto 16px;
+  cursor:pointer;
+  perspective:900px;
+  filter:drop-shadow(0 14px 20px rgba(101,59,75,.14));
+  border:0;
+  background:transparent;
+  padding:0;
+  touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .25s ease;
+}
+.envelope:focus-visible{
+  outline:2px solid var(--rose);
+  outline-offset:6px;
+  border-radius:10px;
+}
+@media(hover:hover){
+  .envelope:hover{transform:translateY(-3px)}
+}
+
+.env-back{
+  position:absolute;
+  inset:0;
+  background:#e8b4bb;
+  border-radius:10px;
+  border:1px solid rgba(200,141,116,.35);
+}
+.env-letter-peek{
+  position:absolute;
+  left:10%;
+  right:10%;
+  top:14px;
+  bottom:16px;
+  background:var(--paper);
+  border-radius:6px;
+  box-shadow:0 2px 8px rgba(0,0,0,.06);
+  transition:transform .55s ease;
+}
+.envelope.open .env-letter-peek{
+  transform:translateY(-22px);
+}
+.env-front{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(145deg, #f4d3d0, #e5abb5);
+  clip-path:polygon(0 0, 50% 56%, 100% 0, 100% 100%, 0 100%);
+  border-radius:10px;
+  z-index:2;
+}
+.env-flap{
+  position:absolute;
+  inset:0 0 auto;
+  height:62%;
+  background:linear-gradient(180deg, #d78b9b, #df9aa8);
+  clip-path:polygon(0 0, 100% 0, 50% 100%);
+  transform-origin:top;
+  transition:transform .65s cubic-bezier(.4, 0, .2, 1);
+  z-index:3;
+}
+.env-seal{
+  position:absolute;
+  z-index:4;
+  left:50%;
+  top:50%;
+  transform:translate(-50%, -50%);
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, #dbb07a, var(--rosegold));
+  border:2px solid rgba(255,250,242,.75);
+  display:grid;
+  place-items:center;
+  color:#fff;
+  font-size:22px;
+  box-shadow:0 6px 14px rgba(101,59,75,.24);
+  transition:opacity .3s ease, transform .3s ease;
+}
+.envelope.open .env-flap{
+  transform:rotateX(180deg);
+  z-index:1;
+}
+.envelope.open .env-seal{
+  opacity:0;
+  transform:translate(-50%, -50%) scale(.5);
+}
+.env-hint{
+  font-size:12.5px;
+  letter-spacing:.6px;
+  color:#8f6872;
+  font-weight:500;
+}
+
+.letter-content{
+  display:none;
+  text-align:left;
+  max-width:720px;
+  margin:34px auto 0;
+  padding:clamp(28px, 5vw, 52px) clamp(22px, 5vw, 48px);
+  position:relative;
+  background-color:var(--paper);
+  background-image:repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    rgba(200,141,116,.13) 31px,
+    rgba(200,141,116,.13) 32px
+  );
+  border:1px solid rgba(200,141,116,.32);
+}
+.letter-content.show{
+  display:block;
+  animation:appear .65s ease both;
+}
+.letter-date-note{
+  font-family:var(--font-script);
+  font-size:22px;
+  color:var(--rosegold);
+  margin-bottom:4px;
+}
+.letter-content h3{
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:clamp(32px, 5.5vw, 40px);
+  line-height:1.15;
+  color:var(--rose);
+  margin-bottom:18px;
+}
+.letter-content p{
+  font-size:clamp(15px, 2.5vw, 16px);
+  line-height:1.9;
+  color:var(--ink);
+  margin:0 0 16px;
+}
+.letter-content .letter-prayer{
+  padding:14px 18px;
+  margin:18px 0;
+  background:rgba(242,201,203,.2);
+  border-left:3px solid var(--rose);
+  border-radius:0 8px 8px 0;
+}
+.letter-content .letter-prayer p:last-child{
+  margin-bottom:0;
+}
+.letter-content .sign{
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:clamp(28px, 4.8vw, 33px);
+  line-height:1.25;
+  color:var(--rose);
+  margin-top:22px;
+  margin-bottom:0;
+}
+@keyframes appear{
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:none}
+}
+
+/* 3. THINGS I ADORE ABOUT YOU */
+#little-things{
+  background:linear-gradient(180deg, #f6e7e6 0%, #f3e0e2 100%);
+}
+.things-grid{
+  max-width:1060px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(4, minmax(0, 1fr));
+  gap:20px;
+}
+.thing{
+  position:relative;
+  padding:28px 20px 24px;
+  min-height:212px;
+  background:var(--paper);
+  border:1px solid rgba(200,141,116,.22);
+  border-radius:6px;
+  box-shadow:0 9px 24px rgba(105,67,74,.09);
+  transform:rotate(var(--tilt, 0deg));
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.thing:nth-child(4n+1){--tilt:-1.3deg}
+.thing:nth-child(4n+2){--tilt:1.1deg}
+.thing:nth-child(4n+3){--tilt:-0.8deg}
+.thing:nth-child(4n){--tilt:1.4deg}
+.thing::before{
+  content:"";
+  position:absolute;
+  top:-9px;
+  left:calc(50% - 34px);
+  width:68px;
+  height:19px;
+  background:rgba(232,185,189,.72);
+  transform:rotate(-2.5deg);
+  pointer-events:none;
+}
+.thing:nth-child(even)::before{
+  background:rgba(200,141,116,.38);
+  transform:rotate(2.5deg);
+}
+.thing .num{
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:25px;
+  color:var(--rosegold);
+}
+.thing h3{
+  font-family:var(--font-serif);
+  font-weight:700;
+  font-size:17.5px;
+  line-height:1.3;
+  color:var(--burgundy);
+  margin:6px 0 8px;
+}
+.thing p{
+  font-size:13.8px;
+  line-height:1.75;
+  color:#6c5960;
+}
+
+/* 4. OUR LITTLE SCRAPBOOK */
+#memories{
+  background:var(--paper);
+}
+.gallery{
+  max-width:1060px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(4, minmax(0, 1fr));
+  gap:24px;
+}
+.photo-card{
+  position:relative;
+  padding:11px 11px 16px;
+  background:#fff;
+  border:1px solid #eadcd6;
+  border-radius:4px;
+  box-shadow:0 10px 24px rgba(81,60,64,.11);
+  transform:rotate(var(--r, 0deg));
+  cursor:pointer;
+  touch-action:manipulation;
+  transition:transform .25s ease, box-shadow .25s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.photo-card::before{
+  content:"";
+  position:absolute;
+  top:-8px;
+  left:50%;
+  width:56px;
+  height:16px;
+  transform:translateX(-50%) rotate(2deg);
+  background:rgba(242,201,203,.72);
+  pointer-events:none;
+}
+.photo-card:nth-child(even)::before{
+  background:rgba(217,204,228,.72);
+  transform:translateX(-50%) rotate(-3deg);
+}
+.photo-card:nth-child(4n+1){--r:-1.8deg}
+.photo-card:nth-child(4n+2){--r:1.4deg}
+.photo-card:nth-child(4n+3){--r:1.9deg}
+.photo-card:nth-child(4n){--r:-1.1deg}
+.photo-card:focus-visible{
+  outline:2px solid var(--rose);
+  outline-offset:4px;
+}
+.photo-card img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  object-position:center 20%;
+  background:#f4e8e4;
+  border-radius:2px;
+}
+.photo-card.is-broken img{
+  display:none;
+}
+.photo-fallback{
+  display:none;
+  width:100%;
+  aspect-ratio:4/5;
+  border-radius:2px;
+  background:linear-gradient(145deg, #fbf0ed, #f4e2e5);
+  border:1px dashed rgba(184,94,112,.35);
+  color:var(--muted);
+  padding:14px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  gap:6px;
+}
+.photo-card.is-broken .photo-fallback{
+  display:flex;
+}
+.photo-fallback-icon{
+  font-family:var(--font-script);
+  font-size:32px;
+  line-height:1;
+  color:var(--rose);
+}
+.photo-fallback-text{
+  font-size:12px;
+  line-height:1.45;
+  color:var(--burgundy);
+}
+.photo-card .heart{
+  font-family:var(--font-script);
+  font-size:24px;
+  line-height:1;
+  color:var(--rose);
+  text-align:center;
+  padding-top:10px;
+}
+
+@media(hover:hover){
+  .photo-card:hover,
+  .thing:hover{
+    transform:rotate(0deg) translateY(-6px);
+    box-shadow:0 18px 34px rgba(81,60,64,.18);
+  }
+}
+
+/* LIGHTBOX */
+.lightbox{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:999;
+  background:rgba(33,21,27,.94);
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  touch-action:pan-y;
+}
+.lightbox.show{display:flex}
+.lightbox figure{
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  max-width:min(90vw, 980px);
+  max-height:88vh;
+}
+.lightbox img{
+  max-width:min(88vw, 960px);
+  max-height:78vh;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  border-radius:6px;
+  background:#180f14;
+  box-shadow:0 22px 60px rgba(0,0,0,.55);
+  user-select:none;
+  -webkit-user-drag:none;
+}
+.lightbox.lb-broken img{
+  display:none;
+}
+.lb-fallback{
+  display:none;
+  width:min(82vw, 420px);
+  aspect-ratio:4/5;
+  max-height:68vh;
+  border-radius:8px;
+  background:rgba(255,250,242,.08);
+  border:1px dashed rgba(244,203,208,.45);
+  color:#f6dce0;
+  padding:24px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  gap:10px;
+}
+.lightbox.lb-broken .lb-fallback{
+  display:flex;
+}
+.lb-fallback-icon{
+  font-family:var(--font-script);
+  font-size:44px;
+  color:#f4cbd0;
+  line-height:1;
+}
+.lb-fallback-text{
+  font-size:14px;
+  line-height:1.6;
+  color:#f6dce0;
+}
+.lb-counter{
+  margin-top:12px;
+  color:#f4d8dc;
+  font-size:13px;
+  letter-spacing:1.5px;
+}
+.lb-close,
+.lb-prev,
+.lb-next{
+  position:fixed;
+  border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.16);
+  color:#fff;
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  font-size:24px;
+  line-height:1;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  z-index:1001;
+  touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .2s ease;
+}
+.lb-close:hover,
+.lb-prev:hover,
+.lb-next:hover{
+  background:rgba(255,255,255,.3);
+}
+.lb-close:focus-visible,
+.lb-prev:focus-visible,
+.lb-next:focus-visible{
+  outline:2px solid #f4cbd0;
+  outline-offset:3px;
+}
+.lb-close{top:16px;right:16px}
+.lb-prev{left:16px;top:50%;transform:translateY(-50%)}
+.lb-next{right:16px;top:50%;transform:translateY(-50%)}
+
+/* 5. BIRTHDAY WISHES */
+#wishes{
+  background:linear-gradient(135deg, #f2e6ee 0%, #f9e9e3 100%);
+  text-align:center;
+}
+.wish-paper{
+  max-width:800px;
+  margin:auto;
+  padding:clamp(30px, 6vw, 58px) clamp(22px, 5vw, 48px);
+  position:relative;
+  transform:rotate(.35deg);
+  background-color:var(--paper);
+  background-image:repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 33px,
+    rgba(200,141,116,.12) 33px,
+    rgba(200,141,116,.12) 34px
+  );
+  border:1px solid rgba(200,141,116,.3);
+}
+.wish-paper::after{
+  content:"♡";
+  position:absolute;
+  bottom:16px;
+  right:22px;
+  font-family:var(--font-script);
+  font-size:28px;
+  color:var(--dusty);
+  pointer-events:none;
+}
+.wish-journal-tag{
+  display:inline-block;
+  font-family:var(--font-script);
+  font-size:24px;
+  color:var(--rosegold);
+  margin-bottom:8px;
+}
+.wish-paper p{
+  font-size:clamp(15px, 2.5vw, 16px);
+  line-height:1.95;
+  color:var(--ink);
+  margin:14px 0;
+}
+.wish-list{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  margin-top:26px;
+}
+.wish-list span{
+  padding:8px 15px;
+  background:#f8e4e0;
+  border:1px solid rgba(184,94,112,.18);
+  border-radius:999px;
+  font-size:12.5px;
+  font-weight:500;
+  color:var(--burgundy);
+}
+
+/* 6. FINAL CLOSING */
+#closing{
+  min-height:84svh;
+  text-align:center;
+  display:grid;
+  place-items:center;
+  background:radial-gradient(circle at 50% 20%, #7a4b5d 0%, var(--burgundy) 55%, #563241 100%);
+  color:#fff7ef;
+  overflow:hidden;
+}
+.closing-inner{
+  position:relative;
+  z-index:1;
+  max-width:720px;
+  padding:clamp(30px, 5vw, 52px) clamp(20px, 5vw, 44px);
+  border:1px solid rgba(244,203,208,.24);
+  border-radius:12px;
+  background:rgba(255,250,242,.04);
+  box-shadow:0 24px 60px rgba(28,14,20,.25);
+}
+.closing-heart{
+  font-size:38px;
+  color:#f2c4c8;
+  margin-bottom:4px;
+}
+.closing-title{
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:clamp(46px, 9.5vw, 84px);
+  line-height:1.02;
+  color:#f4cbd0;
+  margin:12px 0 18px;
+}
+.closing-inner p{
+  font-size:clamp(15px, 2.5vw, 16px);
+  line-height:1.9;
+  color:#f9ece9;
+  margin-bottom:15px;
+}
+.closing-love{
+  font-family:var(--font-serif);
+  font-style:italic;
+  font-weight:600;
+  font-size:clamp(20px, 3.8vw, 25px);
+  color:#f6d3d7;
+  margin-top:22px;
+}
+.closing-sign{
+  font-family:var(--font-script);
+  font-weight:700;
+  font-size:clamp(30px, 5.2vw, 36px);
+  line-height:1.25;
+  color:#f4cbd0;
+  margin-top:10px;
+}
+
+footer{
+  text-align:center;
+  padding:20px 16px;
+  background:var(--burgundy-deep);
+  color:#e9cbd0;
+  font-size:11.5px;
+  letter-spacing:1.4px;
+}
+
+@media(max-width:920px){
+  .things-grid,
+  .gallery{
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media(max-width:620px){
+  section{padding:62px 16px}
+  .things-grid,
+  .gallery{
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:14px;
+  }
+  .thing{
+    min-height:185px;
+    padding:22px 15px 20px;
+  }
+  .thing h3{font-size:16px}
+  .thing p{font-size:13.2px}
+  .photo-card{padding:8px 8px 13px}
+  .lb-prev{left:8px;width:42px;height:42px}
+  .lb-next{right:8px;width:42px;height:42px}
+  .lb-close{top:12px;right:12px;width:42px;height:42px}
+  .letter-content{padding:26px 20px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- 1. BIRTHDAY OPENING -->
+<section id="hero">
+  <span class="decor d1" aria-hidden="true">✿</span>
+  <span class="decor d2" aria-hidden="true">♡</span>
+  <span class="decor d3" aria-hidden="true">✧</span>
+  <span class="decor d4" aria-hidden="true">🌷</span>
+  <div class="hero-stack">
+    <div class="hero-backsheet" aria-hidden="true"></div>
+    <div class="hero-paper">
+      <div class="hero-date-badge">11 December</div>
+      <div class="hero-eyebrow">a little birthday album for someone special</div>
+      <h1 class="hero-title">Happy Birthday</h1>
+      <div class="hero-name">My Lovely Naura</div>
+      <div class="hero-divider" aria-hidden="true"></div>
+      <p class="hero-note">Hari ini tentang kamu, Bebe—tentang semua hal baik yang pantas kamu dapatkan, dan tentang betapa bersyukurnya aku karena ada kamu di hidup aku. 🤍</p>
+      <div class="hero-meta-row">
+        <div class="hero-stamp">for you<br>♡</div>
+        <div class="hero-tag">Chapter New • 11 Dec</div>
+      </div>
+      <a href="#letter-section" class="scroll-cue">SCROLL PELAN-PELAN ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. BIRTHDAY LETTER -->
+<section id="letter-section">
+  <div class="section-head">
+    <div class="kicker">a letter from me to you</div>
+    <h2>Open when you're ready, Bebe</h2>
+    <p class="letter-intro">Aku nulis beberapa hal yang pengen banget aku sampaikan di hari spesial kamu. Klik amplop kecil ini, ya. Isinya khusus buat kamu. ♡</p>
+  </div>
+
+  <div class="envelope-wrap">
+    <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letterContent" aria-label="Buka atau tutup surat ulang tahun">
+      <div class="env-back"></div>
+      <div class="env-letter-peek"></div>
+      <div class="env-flap"></div>
+      <div class="env-front"></div>
+      <div class="env-seal" aria-hidden="true">♡</div>
+    </button>
+    <div class="env-hint" id="envHint" aria-live="polite">tap / click to open the letter</div>
+  </div>
+
+  <article class="letter-content paper-card" id="letterContent">
+    <div class="tape"></div>
+    <div class="letter-date-note">11 December — A note from the heart</div>
+    <h3>To my favorite person, Bebe. ♡</h3>
+
+    <p>Happy birthday, Bebe, my favorite person. Hari ini aku cuma ingin kamu tahu betapa berharganya kamu. Aku harap di hari spesial ini kamu bisa merasa dicintai, dihargai, dan disyukuri sebanyak-banyaknya.</p>
+
+    <p>Aku bersyukur banget karena Allah mempertemukan aku sama kamu. Dari sekian banyak kemungkinan dalam hidup, aku bisa kenal kamu, dekat sama kamu, dan sampai hari ini masih punya kesempatan untuk berjalan sejauh ini bareng kamu. Kehadiran kamu jadi salah satu hal baik yang selalu aku syukuri.</p>
+
+    <div class="letter-prayer">
+      <p>Di umur yang baru ini, doa aku sederhana, tapi sungguh-sungguh: semoga Allah selalu menjaga Bebe, di mana pun kamu berada dan ke mana pun langkah kamu pergi.</p>
+      <p>Semoga kamu selalu diberi kesehatan, umur yang berkah, hati yang tenang, dan kekuatan saat menghadapi hal-hal yang nggak mudah. Semoga Allah melancarkan segala urusan kamu—urusan dunia maupun akhirat—membuka jalan untuk setiap niat baik dan cita-cita kamu, serta menjauhkan kamu dari hal-hal yang buruk.</p>
+      <p>Semoga setiap langkah kamu dipenuhi kemudahan, setiap usaha kamu membuahkan hasil yang baik, dan setiap doa yang kamu simpan dalam hati menemukan jawaban terbaik menurut Allah.</p>
+    </div>
+
+    <p>Aku juga mau minta maaf. Maaf kalau selama ini aku masih sering melakukan kesalahan, belum selalu bisa memahami kamu dengan baik, atau justru merusak mood dan hari kamu karena sikap atau perkataan aku.</p>
+
+    <p>Aku sadar rasa sayang nggak cukup cuma diucapkan; harus ditunjukkan lewat sikap dan usaha untuk jadi lebih baik. Aku nggak mau menjadikan maaf sebagai alasan untuk mengulang kesalahan yang sama. Aku ingin terus belajar, lebih menjaga perasaan kamu, lebih mendengarkan, dan memperbaiki hal-hal yang memang perlu aku perbaiki.</p>
+
+    <p>Aku juga ingin kamu tahu bahwa aku benar-benar bersyukur masih bisa bersama kamu sampai sejauh ini. Terima kasih karena sudah hadir dalam hidup aku, sudah berbagi cerita, tawa, waktu, dan banyak momen berharga bareng aku.</p>
+
+    <p>Aku nggak menganggap kebersamaan kita sebagai sesuatu yang biasa. Aku bersyukur bisa mengenal kamu lebih dekat, melihat kamu bertumbuh, dan menjadi bagian kecil dari perjalanan kamu. Aku sayang kamu, Bebe—bukan karena semuanya selalu sempurna, tapi karena kamu adalah kamu.</p>
+
+    <p>Selamat bertambah usia, sayang. Semoga tahun ini membawa lebih banyak ketenangan, kebahagiaan, kesempatan baik, dan alasan untuk tersenyum. Semoga Allah selalu melindungi kamu, hari ini, esok, dan seterusnya. Aamiin.</p>
+
+    <p class="sign">With all my love and prayers,<br>Zacky ♡</p>
+  </article>
+</section>
+
+<!-- 3. THINGS I ADORE ABOUT YOU -->
+<section id="little-things">
+  <div class="section-head">
+    <div class="kicker">little things, big feelings</div>
+    <h2>Things I adore about you</h2>
+    <p>Bukan daftar yang lengkap, karena kalau harus ditulis semuanya, kayaknya satu album ini nggak bakal cukup. Hehe.</p>
+  </div>
+  <div class="things-grid">
+    <article class="thing"><div class="num">01</div><h3>Your lovely laugh</h3><p>Karena suara ketawa kamu punya cara sendiri buat bikin hari aku terasa lebih ringan.</p></article>
+    <article class="thing"><div class="num">02</div><h3>Your kind heart</h3><p>Cara kamu peduli sama orang lain, bahkan lewat hal-hal kecil yang mungkin kamu sendiri nggak sadar.</p></article>
+    <article class="thing"><div class="num">03</div><h3>Your determination</h3><p>Aku kagum sama kamu yang tetap berusaha, bahkan ketika hari-hari nggak selalu mudah.</p></article>
+    <article class="thing"><div class="num">04</div><h3>Your little stories</h3><p>Cerita random kamu, keluhan kecil, sampai hal receh yang entah kenapa selalu pengen aku dengar.</p></article>
+    <article class="thing"><div class="num">05</div><h3>Ordinary days feel special</h3><p>Hari biasa bisa terasa istimewa cuma karena ada waktu buat ngobrol dan ketawa bareng kamu.</p></article>
+    <article class="thing"><div class="num">06</div><h3>Your soft side</h3><p>Aku suka sisi lembut kamu, termasuk saat kamu berani cerita ketika sedang nggak baik-baik saja.</p></article>
+    <article class="thing"><div class="num">07</div><h3>Growing with you</h3><p>Kamu bikin aku ingin terus belajar, berkembang, dan jadi pasangan yang lebih baik buat kamu.</p></article>
+    <article class="thing"><div class="num">08</div><h3>Simply, you</h3><p>Di antara banyak hal yang bisa aku sebut, yang paling sederhana: aku sayang kamu karena kamu adalah Naura.</p></article>
+  </div>
+</section>
+
+<!-- 4. OUR LITTLE SCRAPBOOK -->
+<section id="memories">
+  <div class="section-head">
+    <div class="kicker">our little scrapbook</div>
+    <h2>Moments worth keeping</h2>
+    <p>Beberapa potongan cerita kita yang pengen aku simpan baik-baik. Semoga halaman ini terus punya ruang untuk kenangan baru. ♡</p>
+  </div>
+  <div class="gallery" id="gallery">
+    <button class="photo-card" type="button" aria-label="Lihat foto 1"><img src="1.jpg" loading="lazy" alt="Kenangan kita 1"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 1.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+    <button class="photo-card" type="button" aria-label="Lihat foto 2"><img src="2.jpg" loading="lazy" alt="Kenangan kita 2"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 2.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+    <button class="photo-card" type="button" aria-label="Lihat foto 3"><img src="3.jpg" loading="lazy" alt="Kenangan kita 3"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 3.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+    <button class="photo-card" type="button" aria-label="Lihat foto 4"><img src="4.jpg" loading="lazy" alt="Kenangan kita 4"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 4.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+    <button class="photo-card" type="button" aria-label="Lihat foto 5"><img src="5.jpg" loading="lazy" alt="Kenangan kita 5"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 5.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+    <button class="photo-card" type="button" aria-label="Lihat foto 6"><img src="6.jpg" loading="lazy" alt="Kenangan kita 6"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 6.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+    <button class="photo-card" type="button" aria-label="Lihat foto 7"><img src="7.jpg" loading="lazy" alt="Kenangan kita 7"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 7.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+    <button class="photo-card" type="button" aria-label="Lihat foto 8"><img src="8.jpg" loading="lazy" alt="Kenangan kita 8"><div class="photo-fallback" aria-hidden="true"><span class="photo-fallback-icon">♡</span><span class="photo-fallback-text">Foto 8.jpg<br>belum tersedia</span></div><div class="heart" aria-hidden="true">♡</div></button>
+  </div>
+</section>
+
+<!-- 5. BIRTHDAY WISHES -->
+<section id="wishes">
+  <div class="section-head">
+    <div class="kicker">a little wish for your new chapter</div>
+    <h2>Birthday Wishes for You</h2>
+  </div>
+  <div class="wish-paper paper-card">
+    <div class="tape"></div>
+    <div class="wish-journal-tag">Doa &amp; Harapan di 11 December ✿</div>
+    <p>Semoga Allah selalu memberi kamu kesehatan, umur yang berkah, hati yang tenang, dan perlindungan dalam setiap langkah.</p>
+    <p>Semoga semua urusan kamu, baik di dunia maupun akhirat, diberi kelancaran dan kemudahan.</p>
+    <p>Semoga Allah menjaga kamu dari hal-hal yang buruk, mempertemukan kamu dengan orang-orang baik, menguatkan kamu saat lelah, dan mengabulkan doa-doa terbaikmu dengan cara dan waktu yang paling tepat.</p>
+    <p>Semoga kamu selalu punya ruang untuk tumbuh, belajar, tertawa, beristirahat, dan menikmati hidup.</p>
+    <p>Dan kalau ada hari yang terasa berat, semoga kamu ingat bahwa kamu nggak harus memikul semuanya sendirian. Aku akan terus berusaha hadir, mendengarkan, dan menemani kamu sebisaku.</p>
+    <div class="wish-list">
+      <span>good health</span>
+      <span>umur yang berkah</span>
+      <span>hati yang tenang</span>
+      <span>kemudahan urusan</span>
+      <span>always here for you ♡</span>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FINAL CLOSING -->
+<section id="closing">
+  <div class="decor d1" aria-hidden="true">✧</div>
+  <div class="decor d2" aria-hidden="true">♡</div>
+  <div class="closing-inner">
+    <div class="closing-heart" aria-hidden="true">♡</div>
+    <div class="kicker" style="color:#e9bdc8">one last thing, birthday girl</div>
+    <h2 class="closing-title">Happy Birthday, Bebe</h2>
+    <p>Semoga Allah selalu menjaga kamu, menyehatkan kamu, melancarkan setiap urusanmu, dan membimbing langkahmu menuju hal-hal yang baik di dunia maupun akhirat.</p>
+    <p>Terima kasih sudah menjadi bagian dari hidup aku. Aku bersyukur untuk setiap cerita dan setiap langkah yang sudah kita lewati.</p>
+    <p>Aku masih punya banyak hal untuk dipelajari sebagai pasanganmu, dan aku ingin terus berusaha mencintai kamu dengan cara yang lebih baik—not just with words, but with actions.</p>
+    <div class="closing-love">I love you, By.</div>
+    <div class="closing-sign">Always yours,<br>Zacky ♡</div>
+  </div>
+</section>
+
+<footer>MADE WITH LOVE, JUST FOR NAURA • 11 DECEMBER ♡</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Galeri foto kenangan" aria-hidden="true">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Tutup galeri foto">&times;</button>
+  <button class="lb-prev" id="lbPrev" type="button" aria-label="Foto sebelumnya">‹</button>
+  <figure>
+    <img id="lbImage" src="" alt="Kenangan kita">
+    <div class="lb-fallback" id="lbFallback" aria-hidden="true">
+      <span class="lb-fallback-icon">♡</span>
+      <span class="lb-fallback-text" id="lbFallbackText">Foto belum dapat dimuat</span>
+    </div>
+    <figcaption class="lb-counter" id="lbCounter" aria-live="polite">1 / 8</figcaption>
+  </figure>
+  <button class="lb-next" id="lbNext" type="button" aria-label="Foto berikutnya">›</button>
+</div>
+
+<script>
+(function () {
+  // 1. Envelope Interaction (Touchscreen, Mouse, and Keyboard)
+  const envelope = document.getElementById('envelope');
+  const letter = document.getElementById('letterContent');
+  const envHint = document.getElementById('envHint');
+
+  function toggleLetter() {
+    const isOpen = envelope.classList.toggle('open');
+    letter.classList.toggle('show', isOpen);
+    envelope.setAttribute('aria-expanded', String(isOpen));
+    if (envHint) {
+      envHint.textContent = isOpen
+        ? 'tap / click envelope to close'
+        : 'tap / click to open the letter';
+    }
+    if (isOpen) {
+      setTimeout(function () {
+        letter.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 240);
+    }
+  }
+
+  if (envelope && letter) {
+    envelope.addEventListener('click', toggleLetter);
+  }
+
+  // 2. Scrapbook Gallery, Broken Image Fallback & Accessible Lightbox
+  const cards = Array.from(document.querySelectorAll('.photo-card'));
+  const lightbox = document.getElementById('lightbox');
+  const lbImage = document.getElementById('lbImage');
+  const lbFallbackText = document.getElementById('lbFallbackText');
+  const lbCounter = document.getElementById('lbCounter');
+  const lbClose = document.getElementById('lbClose');
+  const lbPrev = document.getElementById('lbPrev');
+  const lbNext = document.getElementById('lbNext');
+  const lbFocusable = [lbClose, lbPrev, lbNext].filter(Boolean);
+
+  let currentIndex = 0;
+  let lastTrigger = null;
+
+  // Handle broken thumbnail images gracefully without collapsing layout
+  cards.forEach(function (card) {
+    const img = card.querySelector('img');
+    if (!img) return;
+    function markBroken() {
+      card.classList.add('is-broken');
+      const fallback = card.querySelector('.photo-fallback');
+      if (fallback) fallback.setAttribute('aria-hidden', 'false');
+    }
+    img.addEventListener('error', markBroken);
+    if (img.complete && img.naturalWidth === 0) {
+      markBroken();
+    }
+  });
+
+  if (lbImage) {
+    lbImage.addEventListener('load', function () {
+      if (lightbox) lightbox.classList.remove('lb-broken');
+    });
+    lbImage.addEventListener('error', function () {
+      if (!lightbox || !lightbox.classList.contains('show')) return;
+      lightbox.classList.add('lb-broken');
+      const currentCard = cards[currentIndex];
+      const img = currentCard ? currentCard.querySelector('img') : null;
+      const srcName = img ? img.getAttribute('src') : '';
+      if (lbFallbackText) {
+        lbFallbackText.textContent = srcName
+          ? 'Foto ' + srcName + ' belum dapat dimuat'
+          : 'Foto belum dapat dimuat';
+      }
+    });
+  }
+
+  function showPhoto(index, moveFocus) {
+    if (!cards.length || !lightbox) return;
+    const wasClosed = !lightbox.classList.contains('show');
+    if (wasClosed) {
+      lastTrigger = document.activeElement;
+    }
+
+    currentIndex = (index + cards.length) % cards.length;
+    const card = cards[currentIndex];
+    const img = card.querySelector('img');
+    const isBroken = card.classList.contains('is-broken');
+
+    lightbox.classList.toggle('lb-broken', isBroken);
+
+    if (img && lbImage) {
+      const srcVal = img.getAttribute('src') || '';
+      lbImage.src = srcVal;
+      lbImage.alt = img.getAttribute('alt') || ('Kenangan kita ' + (currentIndex + 1));
+      if (lbFallbackText) {
+        lbFallbackText.textContent = srcVal
+          ? 'Foto ' + srcVal + ' belum dapat dimuat'
+          : 'Foto belum dapat dimuat';
+      }
+    }
+
+    if (lbCounter) {
+      lbCounter.textContent = (currentIndex + 1) + ' / ' + cards.length;
+    }
+
+    lightbox.classList.add('show');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    if ((wasClosed || moveFocus) && lbClose) {
+      lbClose.focus();
+    }
+  }
+
+  function closePhoto() {
+    if (!lightbox || !lightbox.classList.contains('show')) return;
+    lightbox.classList.remove('show', 'lb-broken');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastTrigger && typeof lastTrigger.focus === 'function') {
+      lastTrigger.focus();
+    }
+    lastTrigger = null;
+  }
+
+  cards.forEach(function (card, idx) {
+    card.addEventListener('click', function () {
+      lastTrigger = card;
+      showPhoto(idx, true);
+    });
+  });
+
+  if (lbClose) lbClose.addEventListener('click', closePhoto);
+  if (lbPrev) lbPrev.addEventListener('click', function () { showPhoto(currentIndex - 1, false); });
+  if (lbNext) lbNext.addEventListener('click', function () { showPhoto(currentIndex + 1, false); });
+
+  if (lightbox) {
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox) closePhoto();
+    });
+
+    // Touch Swipe Support (Android, iPhone, iPad)
+    let touchStartX = 0;
+    let touchStartY = 0;
+    lightbox.addEventListener('touchstart', function (e) {
+      if (e.changedTouches && e.changedTouches.length > 0) {
+        touchStartX = e.changedTouches[0].clientX;
+        touchStartY = e.changedTouches[0].clientY;
+      }
+    }, { passive: true });
+
+    lightbox.addEventListener('touchend', function (e) {
+      if (!e.changedTouches || e.changedTouches.length === 0) return;
+      const deltaX = e.changedTouches[0].clientX - touchStartX;
+      const deltaY = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(deltaX) > 42 && Math.abs(deltaX) > Math.abs(deltaY)) {
+        showPhoto(currentIndex + (deltaX < 0 ? 1 : -1), false);
+      }
+    }, { passive: true });
+  }
+
+  // Keyboard Navigation & Focus Trap inside Lightbox
+  document.addEventListener('keydown', function (e) {
+    if (!lightbox || !lightbox.classList.contains('show')) return;
+
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closePhoto();
+      return;
+    }
+    if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      showPhoto(currentIndex - 1, false);
+      return;
+    }
+    if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      showPhoto(currentIndex + 1, false);
+      return;
+    }
+    if (e.key === 'Tab' && lbFocusable.length > 0) {
+      const firstEl = lbFocusable[0];
+      const lastEl = lbFocusable[lbFocusable.length - 1];
+      if (e.shiftKey) {
+        if (document.activeElement === firstEl || !lightbox.contains(document.activeElement)) {
+          e.preventDefault();
+          lastEl.focus();
+        }
+      } else {
+        if (document.activeElement === lastEl || !lightbox.contains(document.activeElement)) {
+          e.preventDefault();
+          firstEl.focus();
+        }
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
